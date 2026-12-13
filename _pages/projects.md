@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A garden 🌱 for some projects of mine. (Disclaimer: I spent 3 years as an AI Security Research Engineer solving problems for Turing's Defence and National Security stakeholders, so much of my research from that period are not public.)
+description: "A garden 🌱 for some projects of mine. (Disclaimer: I spent 3 years as an AI Security Research Engineer solving problems for Turing's Defence and National Security stakeholders, so much of my research from that period are not public.)"
 nav: true
 nav_order: 3
 horizontal: false
