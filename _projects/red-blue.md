@@ -1,7 +1,7 @@
 ---
 layout: page
 title: playbooks for AI red and blue teaming
-description: Summarising the playbooks for AI red and blue teaming developed by my team at The Alan Turing Institute and collaborators from The MITRE Corporation.
+description: Summarising the playbooks for AI red and blue teaming developed with my team at The Alan Turing Institute and collaborators from The MITRE Corporation.
 img: assets/img/red_blue/overview.png
 importance: 4
 ---

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: project canary
-description: Collecting TTPs and behavioural fingerprints from a bunch of AI agents interfacing with vulnerable web apps, and mapping them onto the MITRE ATT&CK matrix
+description: Collecting TTPs and behavioural fingerprints from a bunch of AI agents interfacing with vulnerable web apps, and mapping them onto the MITRE ATT&CK matrix.
 img: assets/img/canary/event.png
 importance: 3
 ---

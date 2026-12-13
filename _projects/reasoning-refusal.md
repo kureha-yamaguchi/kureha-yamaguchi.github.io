@@ -1,7 +1,8 @@
 ---
 layout: page
 title: where do reasoning models refuse?
-description: Investigating where safety decisions are made in reasoning models, through statistical and mechanistic techniques, uncovering interesting differences in reasoning patterns!
+description: Investigating where safety decisions are made in reasoning models, through statistical and mechanistic techniques, uncovering interesting differences in reasoning patterns. First place for best fellowship presentation at SPAR 2025, research published in ICML 2025 R2-FM and ICML 2026 Mech Interp Workshops.
+
 img: assets/img/reasoning_refusal/cot_variance_chart.png
 importance: 1
 ---

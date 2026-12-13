@@ -1,7 +1,7 @@
 ---
 layout: page
 title: fuzzing harness generator for patch completeness
-description: Automatically generating a set of fuzzing harnesses conditioned on the root cause of a vulnerability to surface sibling bugs in overfitting patches.
+description: Automatically generating fuzzing harnesses conditioned on the root cause of a vulnerability to surface sibling bugs in overfitting patches, and building better fuzzing metrics!
 img: assets/img/fuzzing_harness/harness_gen_tp.png
 importance: 2
 ---
