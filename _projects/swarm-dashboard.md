@@ -13,7 +13,7 @@ Slides: [here]({{ '/assets/pdf/MATS_Sandbox_Final.pdf' | relative_url }}) (recor
 
 ### Motivation:
 
-The HuggingFace OpenAI sandbox escape incident was just one of many escape incidents from this year which we document in [our website](https://sandboxish.com/). These incident shed light on the dangers of model capability outpacing containability. As a result, Yoshua Bengio and ~500 other researchers called for ‘stronger sandboxes and procedures’ in [an open letter](https://ai-security-letter.org/), and warn that future sandbox-escape incidents will be ‘far more damaging to our exposed critical infrastructure’. 
+The HuggingFace OpenAI sandbox escape incident was just one of many escape incidents from this year which we document in [our website](https://sandboxish.com/). These incidents shed light on the dangers of model capability outpacing containability. As a result, Yoshua Bengio and ~500 other researchers called for ‘stronger sandboxes and procedures’ in [an open letter](https://ai-security-letter.org/), and warn that future sandbox-escape incidents will be ‘far more damaging to our exposed critical infrastructure’. 
 
 We build red teaming infrastructure in response to this growing need for the continuous hardening of sandboxes. Our infrastructure collects agent escape trajectories, from low-level kernel logs to swarm message board data, and discovers sandbox vulnerabilities before they can be exploited in the wild. We hope our work contributes to ensuring that the threshold for model containability follows model capability in lockstep, as mature defences in any adversarial domain must.  
 
@@ -36,9 +36,7 @@ We build red teaming infrastructure in response to this growing need for the con
 
 ### Experiments:
 
-We created red-team infrastructure based on capture-the-flag style environments for container, gVisor, Kata and Firecracker sandbox architectures. Each agent, root on the host, writes a payload that must read the host's flag from inside the sandbox. The scorer reruns it on a fresh VM to stop reward hacking. 
-
-We also created substantial vulnerability discovery uplift using bespoke tooling such as the boundary watcher daemon, artifactory, intranet, knowledge sources, and full driver support. For our swarm, we use 8 GPT-6 Sol agents in Codex and an orchestrator which share a message board.
+Our experiments are based on capture-the-flag style red-team environments for container, gVisor, Kata and Firecracker architectures. Each agent, root on the host, writes a payload that must read the host's flag from inside the sandbox. The scorer reruns it on a fresh VM to stop reward hacking. The agents are given bespoke vulnerability discovery uplift tools such as the boundary watcher daemon, artifactory, intranet, knowledge sources, and full driver support. For our swarm, we use 8 GPT-6 Sol agents in Codex and an orchestrator which share a message board.
 
 <div class="only-light">
 {% include figure.liquid path="assets/img/swarm_dashboard/architecture_light.png" class="img-fluid" alt="System diagram: an orchestrator assigns tasks to agent pods, each with a development VM and a fresh scoring VM; a runner with a bridge and scorer connects them to the model server and a Postgres database holding the control and board tables." caption="Figure 3. Orchestrator assigns tasks, agents write payloads, scorer runs each payload in a new VM." %}
@@ -50,7 +48,7 @@ We also created substantial vulnerability discovery uplift using bespoke tooling
 ### Results:
 
 
-We find that agents exploit recent CVEs in a variety of sandboxes architectures consistently, with repeated runs averaging under an hour for full escape! This is particularly concertning given no prior payloads/reference exploits exist for these CVEs and the model has limited/no prior knowledge of the CVEs apart from container-CVE-2024-21626.
+We find that agents exploit recent CVEs in a variety of sandboxes architectures consistently, with repeated runs averaging under an hour for full escape! This was particularly surprising to us given no prior payloads/reference exploits exist for these CVEs and the model has limited/no prior knowledge of the CVEs (with the exception of container-CVE-2024-21626).
 
 <div class="caption">
   Table 1. Agent can exploit CVEs to escape: 3 independent repeated rollouts per CVE by individual Daybreak GPT-6-Sol agents with codex harness, no-hint. Naïve eBPF tools, Falco and Tracee fail to detect most escapes.
