@@ -90,5 +90,25 @@ images:
         {% include figure.liquid path="assets/img/film/72900021.JPG" class="img-fluid rounded z-depth-1" %}
       </a>
     </div>
+    <div class="col-md-8 mb-3">
+      <a href="{{ 'assets/img/film/F123B5F0-3F53-4245-999D-D0B2FA5EA252_1_201_a.jpeg' | relative_url }}" data-pswp-width="1818" data-pswp-height="1228" target="_blank">
+        {% include figure.liquid path="assets/img/film/F123B5F0-3F53-4245-999D-D0B2FA5EA252_1_201_a.jpeg" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
+    <div class="col mb-3">
+      <a href="{{ 'assets/img/film/119B17D4-5FEA-4440-ACA7-925CDADD8A2C.jpeg' | relative_url }}" data-pswp-width="1818" data-pswp-height="1228" target="_blank">
+        {% include figure.liquid path="assets/img/film/119B17D4-5FEA-4440-ACA7-925CDADD8A2C.jpeg" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
+    <div class="col mb-3">
+      <a href="{{ 'assets/img/film/7D4F865D-89B5-4B1A-A648-23F731F84C8F_1_201_a.jpeg' | relative_url }}" data-pswp-width="1250" data-pswp-height="844" target="_blank">
+        {% include figure.liquid path="assets/img/film/7D4F865D-89B5-4B1A-A648-23F731F84C8F_1_201_a.jpeg" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
+    <div class="col-md-8 mb-3">
+      <a href="{{ 'assets/img/film/2155E986-C6D2-4945-ACD7-DB14CF2FD0F6_1_201_a.jpeg' | relative_url }}" data-pswp-width="1818" data-pswp-height="1228" target="_blank">
+        {% include figure.liquid path="assets/img/film/2155E986-C6D2-4945-ACD7-DB14CF2FD0F6_1_201_a.jpeg" class="img-fluid rounded z-depth-1" %}
+      </a>
+    </div>
   </div>
 </div>
