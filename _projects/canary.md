@@ -6,7 +6,7 @@ img: assets/img/canary/event.png
 importance: 3
 ---
 
-**Context**: A project write-up from the BlueDot def/acc hackathon in Nov 2025. I'll be writing up a brief description of everything we achieved in 2 days, what we learnt and how one could build on our work. Currently still WIP, but will be updating this page soon!
+**Context**: A project write-up from the BlueDot def/acc hackathon in Nov 2025. Currently still WIP, but will be updating this page when I get the chance! Particularly in light of recent work (e.g. [https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack](https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack)).
 
 **Code**: [https://github.com/kureha-yamaguchi/canary](https://github.com/kureha-yamaguchi/canary)
 
