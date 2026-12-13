@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Engineer @ <a href='https://www.turing.ac.uk/'>The Alan Turing Institute</a> | London, UK
+subtitle: AI Security Research Engineer @ <a href='https://www.matsprogram.org/'>MATS Research</a>
 
 profile:
   align: right
@@ -19,8 +19,7 @@ social: true # includes social icons at the bottom of the page
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I'm Kureha (pronounced cray.ha)- an AI Researcher at UK’s National Institute for Data Science and AI, also known as <a href='https://www.turing.ac.uk/'>The Alan Turing Institute</a>. I investigate AI system vulnerabilities and develop secure ML solutions, delivering impact-driven frontier research and engineering within the Turing's Defence and National Security programme.
+Hi! I'm Kureha (pronounced cray.ha)- a Fellow at <a href='https://www.matsprogram.org/'>MATS Research</a>, researching sandbox security and trying to mitigate catastrophic loss-of-control risks from cyber-capable models. Previously, I was an AI Security Research Engineer for 3 years at The Alan Turing Institute (projects include backdooring robotics, shipping safety-critical software to National Security stakeholders, and evading malware classifiers in mobile apps). I did my undergrad and masters in Information and Computer Engineering from <a href='https://www.cam.ac.uk/'>University of Cambridge</a> supported by a 4-year scholarship.
 
-Prior to research, I was at the <a href='https://www.cam.ac.uk/'>University of Cambridge</a> completing my undergraduate and master's degrees in Information and Computer Engineering, supported by a scholarship from the Institution of Engineering and Technology.
 
-I love coding, and I really care about problem-solving in a socially responsible way that actually benefits humanity. Still figuring it all out and enjoying the process- thanks for visiting my page!
+I really love problem-solving and thinking creatively, and care deeply about AI going well for humanity. Still figuring it all out and enjoying the process- thanks for visiting my page!
