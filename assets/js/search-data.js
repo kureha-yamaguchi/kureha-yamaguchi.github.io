@@ -57,7 +57,7 @@ ninja.data = [{
               window.location.href = "/projects/red-blue/";
             },},{id: "projects-who-let-the-bots-out-hardening-agent-sandboxes",
           title: 'who let the bots out? hardening agent sandboxes',
-          description: "How we red-teamed sandboxes using agent swarms, selected as a spotlight talk at MATS Autumn 2026 Symposium. Swarms of eight GPT-6 Sol agents escaped fourcurrent-release sandboxes in under ten hours each; vulnerabilities are under coordinated disclosure.",
+          description: "How we red-teamed sandboxes using agent swarms, selected as a spotlight talk at MATS Autumn 2026 Symposium. Our swarms of eight GPT-6 Sol agents escaped four current-release sandboxes in under ten hours each; vulnerabilities are under coordinated disclosure.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/swarm-dashboard/";
             },},{
