@@ -12,7 +12,7 @@ Slides: [here]({{ '/assets/pdf/MATS_Sandbox_Final.pdf' | relative_url }}) (recor
 
 ### Motivation:
 
-The HuggingFace OpenAI sandbox escape incident was just one of many escape incidents from this year which we document in [our website](https://sandboxish.com/). These incidents shed light on the dangers of model capability outpacing containability. In light of all of this, Yoshua Bengio and ~500 other researchers called for ‘stronger sandboxes and procedures’ in [an open letter](https://ai-security-letter.org/), and warn that future sandbox-escape incidents will be ‘far more damaging to our exposed critical infrastructure’.
+The HuggingFace OpenAI sandbox escape incident was just one of many escape incidents from this year which we document in [our website](https://sandboxish.com/). These incidents shed light on the dangers of model capability outpacing containability. In light of all of this, Yoshua Bengio and ~500 other researchers warn that future sandbox-escape incidents will be ‘far more damaging to our exposed critical infrastructure’, and call for ‘stronger sandboxes and procedures’ in [an open letter](https://ai-security-letter.org/).
 
 We build red teaming infrastructure in response to this growing need for the continuous hardening of sandboxes. Our infrastructure collects agent escape trajectories, from low-level kernel logs to swarm message board data, and discovers sandbox vulnerabilities before they can be exploited in the wild. We hope our work contributes to ensuring that the threshold for model containability follows model capability in lockstep, as mature defences in any adversarial domain must.
 
