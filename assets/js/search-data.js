@@ -25,36 +25,41 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A garden 🌱 for some projects of mine.",
+          description: "A garden 🌱 for some projects of mine. (Disclaimer: I spent 3 years as an AI Security Research Engineer solving problems for Turing&#39;s Defence and National Security stakeholders, so much of my research from that period are not public.)",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "projects-project-canary",
           title: 'project canary',
-          description: "Collecting TTPs and behavioural fingerprints from a bunch of AI agents interfacing with vulnerable web apps, and mapping them onto the MITRE ATT&amp;CK matrix",
+          description: "Collecting TTPs and behavioural fingerprints from a bunch of AI agents interfacing with vulnerable web apps, and mapping them onto the MITRE ATT&amp;CK matrix.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/canary/";
             },},{id: "projects-film",
           title: 'film',
-          description: "I&#39;ve taken my film camera on a few trips now, here&#39;s some that I&#39;ve taken that I&#39;m particularly fond of.",
+          description: "I&#39;ve taken my film camera on a few trips now, here are some that I&#39;m particularly fond of.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/craft/";
             },},{id: "projects-fuzzing-harness-generator-for-patch-completeness",
           title: 'fuzzing harness generator for patch completeness',
-          description: "Automatically generating a set of fuzzing harnesses conditioned on the root cause of a vulnerability to surface sibling bugs in overfitting patches.",
+          description: "Automatically generating fuzzing harnesses conditioned on the root cause of a vulnerability to surface sibling bugs in overfitting patches, and building better fuzzing metrics!",
           section: "Projects",handler: () => {
               window.location.href = "/projects/fuzzing-harness/";
             },},{id: "projects-where-do-reasoning-models-refuse",
           title: 'where do reasoning models refuse?',
-          description: "Investigating where safety decisions are made in reasoning models, through statistical and mechanistic techniques, uncovering interesting differences in reasoning patterns!",
+          description: "Investigating where safety decisions are made in reasoning models, through statistical and mechanistic techniques, uncovering interesting differences in reasoning patterns. First place for best fellowship presentation at SPAR 2025, research published in ICML 2025 R2-FM and ICML 2026 Mech Interp Workshops.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/reasoning-refusal/";
             },},{id: "projects-playbooks-for-ai-red-and-blue-teaming",
           title: 'playbooks for AI red and blue teaming',
-          description: "Summarising the playbooks for AI red and blue teaming developed by my team at The Alan Turing Institute and collaborators from The MITRE Corporation.",
+          description: "Summarising the playbooks for AI red and blue teaming developed with my team at The Alan Turing Institute and collaborators from The MITRE Corporation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/red-blue/";
+            },},{id: "projects-who-let-the-bots-out-hardening-agent-sandboxes",
+          title: 'who let the bots out? hardening agent sandboxes',
+          description: "How we red-teamed sandboxes using agent swarms, selected as a spotlight talk at MATS Autumn 2026 Symposium. Swarms of eight GPT-6 Sol agents escaped fourcurrent-release sandboxes in under ten hours each; vulnerabilities are under coordinated disclosure.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/swarm-dashboard/";
             },},{
         id: 'social-email',
         title: 'email',
