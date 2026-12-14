@@ -9,7 +9,7 @@ last_name: Yamaguchi
 contact_note: >
   Get in touch! My response time will be quickest via LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Kureha Yamaguchi - AI Security Researcher at The Alan Turing Institute. Portfolio website featuring research on AI vulnerabilities, machine learning security, and academic publications.
+  Kureha Yamaguchi - Fellow at MATS Research working on sandbox security. Previously AI Security Research Engineer at The Alan Turing Institute.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
