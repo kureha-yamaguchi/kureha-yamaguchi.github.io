@@ -6,9 +6,9 @@ img: assets/img/swarm_dashboard/timeline.png
 importance: 0
 ---
 
-Our swarms of eight GPT-6 Sol agents escaped four current-release sandboxes in under ten hours each; vulnerabilities are under coordinated disclosure. Our project began in September 2026 and is still in progress. In the meantime, it was selected as a spotlight talk at the MATS Autumn Symposium 2026.
+**Context**: Our project began in September 2026 under the systems security track in MATS 11.0 and is still in progress. In the meantime, it was selected as a spotlight talk at the MATS Autumn Symposium 2026.
 
-Slides: [here]({{ '/assets/pdf/MATS_Sandbox_Final.pdf' | relative_url }}) (recording coming soon!)
+**Slides**: [here]({{ '/assets/pdf/MATS_Sandbox_Final.pdf' | relative_url }}) (recording coming soon!)
 
 ### Motivation:
 
