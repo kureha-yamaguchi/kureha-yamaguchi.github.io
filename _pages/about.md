@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: AI Security Research Engineer @ <a href='https://www.matsprogram.org/'>MATS Research</a>
+subtitle: Research Fellow @ <a href='https://www.matsprogram.org/'>MATS Research</a>
 header_image: Crimson_Momiji_Mountain_Seal_smoothed.png # shown to the left of the name and subtitle
 header_image_caption: "fun fact about the hanko: Kureha is written as 'autumn leaves' in Japanese and Yamaguchi is written as 'mouth of the mountain'" # shown when hovering over the image
 
