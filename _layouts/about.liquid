@@ -2,16 +2,31 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+  <header class="post-header{% if page.header_image %} d-flex align-items-start{% endif %}">
+    {% if page.header_image %}
+      <span
+        class="hanko"
+        {% if page.header_image_caption %}
+          tabindex="0"
+        {% endif %}
+      >
+        <img src="{{ page.header_image | prepend: '/assets/img/' | relative_url }}" alt="">
+        {% if page.header_image_caption %}
+          <span class="hanko-tip" role="tooltip">{{ page.header_image_caption }}</span>
+        {% endif %}
+      </span>
+    {% endif %}
+    <div>
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      <p class="desc">{{ page.subtitle }}</p>
+    </div>
   </header>
 
   <article>
@@ -66,7 +81,14 @@ layout: default
 
     <!-- Social -->
     {% if page.social %}
-      <div class="social">
+      <div class="social hanko-icons">
+        <!-- Filter that gives the contact icons the uneven, hand-carved edges of the hanko seal -->
+        <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+          <filter id="hanko-rough" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="2" seed="11" result="wobble" />
+            <feDisplacementMap in="SourceGraphic" in2="wobble" scale="6" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+        </svg>
         <div class="contact-icons">{% include social.liquid %}</div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
