@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A garden for some projects of mine 🍁. (Disclaimer: I spent 3 years as an AI Security Research Engineer solving problems for Turing&#39;s Defence and National Security stakeholders, so much of my research from that period are not public.)",
+          description: "A garden for some projects of mine 🍁.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
