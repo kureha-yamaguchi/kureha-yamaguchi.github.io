@@ -1,7 +1,7 @@
 ---
 layout: page
 title: implementing PIPPS on smartphone robots
-description: "Implementing PIPPS, a novel RL algorithm, on real-world experiments. My project during my internship at the Neural Computation Unit, Okinawa Institute of Science and Technology, supervised by Prof. Kenji Doya (July ~ September 2021)."
+description: "Implementing PIPPS, a novel RL algorithm, on real-world experiments. My internship project at the Neural Computation Unit, Okinawa Institute of Science and Technology, supervised by Prof. Kenji Doya (July ~ September 2021)."
 img: assets/img/pipps/slide6.png
 importance: 6
 ---
