@@ -3,7 +3,7 @@ layout: page
 title: implementing PIPPS on smartphone robots
 description: "Implementing PIPPS, a novel RL algorithm, on real-world experiments. My internship project at the Neural Computation Unit, Okinawa Institute of Science and Technology, supervised by Prof. Kenji Doya (July ~ September 2021)."
 img: assets/img/pipps/slide6.png
-importance: 6
+importance: 5
 ---
 
 **Context**: During my internship at the Neural Computation Unit at OIST in 2021, I provided embedded hardware and software support for multi-purpose, multi-sensor autonomous systems. I took the initiative to approach my supervisor Prof. Doya and collaborator Dr. Parmas with an ambitious proof-of-concept project, involving the implementation of a novel RL framework called [PIPPS](https://arxiv.org/pdf/1902.01240), which stands for probabilistic inference for particle-based policy search.
