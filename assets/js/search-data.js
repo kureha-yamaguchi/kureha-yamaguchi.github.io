@@ -45,6 +45,11 @@ ninja.data = [{
           description: "Automatically generating fuzzing harnesses conditioned on the root cause of a vulnerability to surface sibling bugs in overfitting patches, and building better fuzzing metrics!",
           section: "Projects",handler: () => {
               window.location.href = "/projects/fuzzing-harness/";
+            },},{id: "projects-implementing-pipps-on-smartphone-robots",
+          title: 'implementing PIPPS on smartphone robots',
+          description: "Implementing PIPPS, a novel RL algorithm, on real-world experiments. My project during my internship at the Neural Computation Unit, Okinawa Institute of Science and Technology, supervised by Prof. Kenji Doya (July ~ September 2021).",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pipps/";
             },},{id: "projects-where-do-reasoning-models-refuse",
           title: 'where do reasoning models refuse?',
           description: "Investigating where safety decisions are made in reasoning models, through statistical and mechanistic techniques, uncovering interesting differences in reasoning patterns. First place for best fellowship presentation at SPAR 2025, research published in ICML 2025 R2-FM and ICML 2026 Mech Interp Workshops.",
