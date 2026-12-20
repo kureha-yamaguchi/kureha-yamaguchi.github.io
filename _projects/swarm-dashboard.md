@@ -8,7 +8,7 @@ importance: 0
 
 **Context**: Our project began in September 2026 under the systems security track in MATS 11.0 and is still in progress. In the meantime, it was selected as a spotlight talk at the MATS Autumn Symposium 2026.
 
-**Slides**: [here]({{ '/assets/pdf/MATS_Sandbox_Final.pdf' | relative_url }}) (recording coming soon!)
+**Talk**: [recording](https://m.youtube.com/watch?v=RXH0NDH40_o&pp=ygUVbWF0cyByZXNlYXJjaCBwcm9ncmFt&ra=m), [slides]({{ '/assets/pdf/MATS_Sandbox_Final.pdf' | relative_url }})
 
 ### Motivation:
 
